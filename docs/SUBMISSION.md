@@ -72,7 +72,7 @@ Telegram. If the LLM is unavailable, a rule-based advisor answers from the same 
 
 ## 3. Prototype link
 
-`<Hugging Face Spaces / Render URL>`
+https://khetkavach-0ni1.onrender.com
 
 ## 4. Demo video
 
@@ -80,7 +80,7 @@ Telegram. If the LLM is unavailable, a rule-based advisor answers from the same 
 
 ## 5. GitHub repository
 
-https://github.com/Sameer6556/code-benders
+https://github.com/Sameer6556/KhetKavach
 
 ## 6. Pitch deck
 
