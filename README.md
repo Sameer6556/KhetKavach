@@ -12,8 +12,7 @@ against the live evidence** before the farmer sees it.
 
 | | |
 |---|---|
-| 🌐 Live app | `<add your Hugging Face Spaces / Render URL>` |
-| 🎬 Demo video | `<add your 2–3 min video link>` |
+| 🌐 Live app | https://khetkavach-0ni1.onrender.com (free hosting: the first visit can take a minute) |
 | 📊 Pitch deck | [docs/PITCH_DECK.md](docs/PITCH_DECK.md) |
 | 🧭 Architecture deep-dive | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
 
@@ -197,11 +196,11 @@ API-shaped responses used **only** by the offline test suite; the application ne
 [Google AI Studio](https://aistudio.google.com/apikey)) or `ANTHROPIC_API_KEY`. Without a key the rule-based mode is used.
 
 ```bash
-git clone https://github.com/Sameer6556/code-benders.git
+git clone https://github.com/Sameer6556/KhetKavach.git
 ```
 
 ```bash
-cd code-benders
+cd KhetKavach
 ```
 
 ```bash
@@ -250,7 +249,7 @@ self-correction, tool-error recovery, outage and rate-limit fallback, model fall
 
 The app is one Docker container listening on `$PORT` (default 7860).
 
-**Hugging Face Spaces (free, recommended):**
+**Hugging Face Spaces** (a Docker Space needs a PRO account):
 
 1. Create a new Space and choose the **Docker** SDK.
 2. Push this repository to the Space.
@@ -294,15 +293,16 @@ docker run -p 7860:7860 --env-file .env khetkavach
 | `KK_LLM_PROVIDER` | `auto` | `auto` (Claude if its key is set, else Gemini), `gemini`, `claude` or `rules` |
 | `KK_EFFORT` | `medium` | Claude reasoning effort (`low` = faster/cheaper, `high` = deeper) |
 
-> **Gemini free tier:** it has per-minute and per-day request limits. One farmer question uses 2–4 model calls. If a limit is hit
-> mid-demo, the rule-based advisor answers automatically and the trace says why. Under Google's terms, free-tier prompts may be used to
-> improve Google's products, so don't send personal data.
 | `DATA_GOV_IN_API_KEY` | public sample key | Agmarknet mandi prices (sample key: max 10 records) |
 | `TELEGRAM_BOT_TOKEN` | – | Push Sentinel alerts to farmers' Telegram |
 | `KK_SENTINEL_INTERVAL_MIN` | `180` | Background monitoring interval (0 = off) |
 | `KK_SATELLITE` | `1` | Sentinel-2 NDVI analysis on/off |
 | `KK_DB_PATH` | `./data/khetkavach.db` | SQLite file (cache, farms, alerts) |
 | `KK_AGENT_TIMEOUT` | `180` | Seconds before an agent turn falls back to rules |
+
+> **Gemini free tier:** it has per-minute and per-day request limits. One farmer question uses 2–4 model calls. If a limit is hit
+> mid-demo, the rule-based advisor answers automatically and the trace says why. Under Google's terms, free-tier prompts may be used to
+> improve Google's products, so don't send personal data.
 
 ## 10. Project structure
 

@@ -107,7 +107,7 @@ def get_settings() -> Settings:
         http_timeout_s=_env_float("KK_HTTP_TIMEOUT", 20.0),
         agent_timeout_s=_env_float("KK_AGENT_TIMEOUT", 180.0),
         max_agent_steps=_env_int("KK_MAX_AGENT_STEPS", 8),
-        contact=os.getenv("KK_CONTACT", "https://github.com/Sameer6556/code-benders").strip(),
+        contact=os.getenv("KK_CONTACT", "https://github.com/Sameer6556/KhetKavach").strip(),
     )
     if settings.using_sample_mandi_key:
         log.warning("DATA_GOV_IN_API_KEY not set: using data.gov.in's public sample key (max 10 records/call).")
